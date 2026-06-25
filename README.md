@@ -1,6 +1,6 @@
 # 중요위험이전(SRT) 합성증권화의 국내 은행 자본경감 효과
 
-> **국내 11개 은행** 공시(Pillar 3) 자료 기반 **바젤 SEC-SA 반사실 시뮬레이션** — BCBS(2026) SRT 분석보고서의 감독 시사점을 중심으로
+> **국내 11개 은행** 공시(Pillar 3) 자료 기반 **바젤 SEC-SA counterfactual 시뮬레이션** — BCBS(2026) SRT 분석보고서의 감독 시사점을 중심으로
 > **연구 드래프트 (Working Paper v1.1)**
 
 ![thumbnail](assets/thumbnail.png)
