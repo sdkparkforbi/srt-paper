@@ -34,7 +34,7 @@ d.text((70,120), "중요위험이전(SRT) 합성증권화의", font=F(malgunbd,5
 d.text((70,184), "국내 은행 자본경감 효과", font=F(malgunbd,52), fill="#ffffff")
 
 # subtitle
-d.text((70,266), "국내 12개 은행 공시·금감원 FISIS 기반 SEC-SA counterfactual", font=F(malgun,25), fill="#cdddf5")
+d.text((70,266), "국내 12개 은행 공시·금감원 FISIS 기반 SEC-SA 시뮬레이션", font=F(malgun,25), fill="#cdddf5")
 d.text((70,302), "— BCBS(2026) SRT 분석보고서의 감독 시사점을 중심으로 —", font=F(malgun,22), fill="#9fb6dd")
 
 # key result chips (per-bank CET1 uplift mini bars)
